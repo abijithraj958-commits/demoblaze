@@ -1,34 +1,66 @@
----
+# DemoBlaze E-Commerce Website – Manual & Automation Testing
 
-## Project Documentation
+## 1. Project Introduction
+This project focuses on manual and automation testing of the DemoBlaze E-Commerce Website to verify its functionality, usability, and reliability. The objective was to identify defects, validate important user flows, and ensure the application works as expected.
 
-This project includes both Manual Testing and Automation Testing.
+## 2. Application Under Test
+- **Application:** DemoBlaze E-Commerce Website
+- **Website:** https://www.demoblaze.com/
+- **Project Type:** Final QA Testing Project
 
-### 1. Manual Testing
+## 3. Scope of Testing
+The following modules were covered:
+- User Sign Up
+- User Login
+- Product Browsing
+- Shopping Cart
+- Place Order
+- Navigation and Common Features
 
-All manual testing documents are available below:
+## 4. Key Features Covered
+- User registration and authentication
+- Login with valid and invalid credentials
+- Product listing and category navigation
+- Adding and managing products in the cart
+- Placing orders
+- Form validation and error handling
 
-- [Test Plan](Documents/TEST%20PLAN%20DOCUMENT%20%281%29.docx)
-- [Feature List](Documents/FEATURE%20LIST.docx)
-- [Manual Test Cases](Documents/TEST%20CASES%20%281%29.xlsx)
-- [Requirement Traceability Matrix](Documents/RTM%20%281%29.xlsx)
-- [Bug Report](Documents/BUG%20REPORT%20%282%29.xlsx)
-- [Test Summary Report](Documents/TEST%20SUMMARY%20REPORT%20%281%29.docx)
+## 5. Types of Testing Performed
+- Functional Testing
+- Positive and Negative Testing
+- UI Testing
+- Regression Testing
+- Defect Retesting
+- Manual Testing
+- Automation Testing
 
-### 2. Automation Testing
-
-**Tools Used:**
+## 6. Tools and Technologies
 - Selenium WebDriver
 - Java
 - TestNG
 - Maven
 - Apache POI
-- Page Object Model (POM)
+- Jira
+- Git and GitHub
 
-**Automation Source Code:** Available in the `src/test` folder.
+## 7. Test Execution Summary
+### Manual Testing
+- Test Cases Designed and Executed: 175
+- Defects Identified: 18
 
----
+### Automation Testing
+- Test Scenarios Automated: 58
+- Framework: Selenium WebDriver with Java and TestNG
+- Design Pattern: Page Object Model (POM)
+- Test Data Management: Apache POI (Excel)
 
-**Project:** DemoBlaze E-Commerce Website
+## 8. Test Documentation
+- Test Plan
+- Test Scenarios
+- Test Cases
+- Requirement Traceability Matrix (RTM)
+- Bug Reports
+- Test Summary Report
 
-**Testing:** Manual and Automation Testing
+## 9. Project Repository
+GitHub: https://github.com/abijithraj958-commits/demoblaze
